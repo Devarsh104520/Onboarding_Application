@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Database files
+*.db
+*.sqlite3
+
+# macOS metadata
+.DS_Store
+
+# Windows metadata
+Thumbs.db
+desktop.ini
+
+# Environment files with secrets (keep server/.env as it's non-sensitive)
+
+# Logs
+*.log
+
+# Build output
+dist/
+build/
+
+# R history
+.Rhistory
+
+# Screenshots / non-essential images at root
+ADD_staff_member_SS.png
+Screenshot*.png
